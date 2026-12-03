@@ -1,0 +1,20 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX voc4cat: <https://w3id.org/nfdi4cat/voc4cat_>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+voc4cat:0008312
+    a skos:Concept ;
+    dcterms:created "2026-12-03"^^xsd:date ;
+    dcterms:identifier "0008312"^^xsd:token ;
+    dcterms:modified "2026-12-03"^^xsd:date ;
+    dcterms:provenance <https://github.com/nfdi4cat/voc4cat/blame/main/vocabularies/voc4cat/IDs0008xxx/0008312.ttl> ;
+    rdfs:seeAlso <https://github.com/nfdi4cat/voc4cat/blame/main/vocabularies/voc4cat/IDs0008xxx/0008312.ttl> ;
+    skos:altLabel "flow rate of feed"@en ;
+    skos:broader voc4cat:0000186 ;
+    skos:changeNote "0000-0001-5161-4801 Arjun Neyyathala created this resource"@en ;
+    skos:definition "The quantity of feed supplied to a reaction system per unit time."@en ;
+    skos:inScheme <https://w3id.org/nfdi4cat/voc4cat> ;
+    skos:prefLabel "feed flow rate"@en ;
+.
